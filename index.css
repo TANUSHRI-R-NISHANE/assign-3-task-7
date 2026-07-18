@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.d1{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(129, 205, 230);
+    padding: 5px;
+}
+.card{
+    width: 100%;
+    height: 100%;
+    /* border: 1px solid black; */
+    background-color: white;
+    padding: 10px;
+}
+.sec1{
+    width: 100%;
+    height: 20%;
+    /* border: 1px solid blue; */
+    display: flex;
+    /* padding: 10px; */
+}
+.sec1-left{
+    width: 60%;
+    height: 100%;
+    /* border: 1px solid red; */
+}
+button{
+    border: none;
+    padding: 10px;
+    background-color: rgb(26, 57, 216);
+    border-radius: 10px;
+    color: white;
+}
+.sec1-right{
+    width: 40%;
+    height: 100%;
+    /* border: 1px solid red; */
+}
+.sec2{
+    width: 100%;
+    height: 20%;
+    /* border: 1px solid blue; */
+    background-color: rgb(129, 205, 230);
+    border-radius: 20px;
+    display: flex;
+}
+.sec2-left{
+    width: 25%;
+    height: 100%;
+    /* border: 1px solid black; */
+}
+.sec2-right{
+    width: 75%;
+    height: 100%;
+    /* border: 1px solid black; */
+    padding: 10px;
+    color: rgb(48, 46, 46);
+}
+.sec3{
+    width: 100%;
+    height: 30%;
+    /* border: 1px solid blue; */
+    padding: 5px;
+}
+.box{
+    height: 100%;
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+}
+.box1,.box2,.box3{
+    width:30%;
+    height: 80%;
+    /* border: 1px solid black; */
+    text-align: center;
+    background-color: rgb(20, 255, 173);
+    border-radius: 15px;
+}
+.box2{
+    background-color: rgb(255, 28, 210);
+}
+.box3{
+    background-color: blueviolet;
+}
+.sec4{
+    width: 100%;
+    height: 30%;
+    /* border: 1px solid blue; */
+    /* padding: 10px; */
+}
+.sec4-card{
+    width: 100%;
+    height: 90%;
+    /* border:1px solid blue; */
+    display: flex;
+    background-color: rgb(249, 171, 168);
+    border-radius: 20px;
+}
+.sec4-left{
+    width: 25%;
+    height: 100%;
+    /* border: 1px solid black; */
+    padding: 10px;
+    display: flex;
+    justify-content: right;
+}
+.sec4-right{
+    width: 75%;
+    height: 100%;
+    /* border: 1px solid black; */
+    padding: 10px;
+    color: rgb(48, 46, 46);
+}
+@media (min-width:1024px) {
+  body{
+        display: flex;
+        justify-content: center;
+    }
+    .d1{
+    width: 30%;
+    height: 100vh;
+    background-color: rgb(129, 205, 230);
+    padding: 5px;
+}
+    .card{
+    width: 100%;
+    height: 100%;
+    /* border: 1px solid black; */
+    background-color: white;
+    padding: 10px;
+}
+}
